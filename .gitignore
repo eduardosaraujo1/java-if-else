@@ -1,0 +1,16 @@
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Compilados
+bin/
+target/
+out/
+
+# Logs
+*.log
+
+# SO
+.DS_Store
+Thumbs.db
